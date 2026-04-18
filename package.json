@@ -1,0 +1,14 @@
+{
+  "name": "ax-wallet",
+  "version": "1.0.0",
+  "description": "AX Wallet - Full Stack Fintech App",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start"
+  },
+  "workspaces": ["backend", "frontend"]
+}
